@@ -1,0 +1,281 @@
+/* ==========================================
+                PREMIUM NAVBAR
+========================================== */
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: 0.35s ease;
+}
+
+.navbar{
+    
+
+    width: 100%;
+    height: 80px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 8%;
+
+    background: rgba(7,11,20,.55);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border-bottom: 1px solid rgba(255,255,255,.08);
+
+}
+
+/* ================= LOGO ================= */
+
+.logo{
+
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: .5px;
+
+    color: #FFFFFF;
+
+}
+
+.logo span{
+
+    color: #3B82F6;
+
+}
+
+/* ================= MENU ================= */
+
+.nav-links{
+
+    display: flex;
+    align-items: center;
+    gap: 38px;
+
+}
+
+.nav-links li{
+
+    position: relative;
+
+}
+
+.nav-links li a{
+
+    color: #C8D1E1;
+
+    font-size: 15px;
+
+    font-weight: 400;
+
+    transition: .3s ease;
+
+    position: relative;
+
+}
+
+/* Underline Animation */
+
+.nav-links li a::after{
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -8px;
+
+    width: 0;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        #3B82F6,
+        #8B5CF6
+    );
+
+    border-radius: 50px;
+
+    transition: .35s ease;
+
+}
+
+.nav-links li a:hover{
+
+    color: #FFFFFF;
+
+}
+
+.nav-links li a:hover::after{
+
+    width: 100%;
+
+}
+
+
+
+/* ================= RESUME BUTTON ================= */
+
+.resume-btn{
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 13px 24px;
+
+    border-radius: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #3B82F6,
+        #6366F1
+    );
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    transition: .35s ease;
+
+    box-shadow: 0 15px 35px rgba(59,130,246,.30);
+
+}
+
+.resume-btn i{
+
+    font-size: 13px;
+
+}
+
+.resume-btn:hover{
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 20px 45px rgba(59,130,246,.45);
+
+}
+
+/* ================= HAMBURGER ================= */
+
+.menu-btn{
+
+    display: none;
+
+    font-size: 28px;
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+/* ================= NAVBAR SCROLL EFFECT ================= */
+
+header.scrolled .navbar{
+
+    height: 72px;
+
+    background: rgba(7,11,20,.88);
+
+    border-bottom: 1px solid rgba(255,255,255,.06);
+
+    box-shadow: 0 8px 35px rgba(0,0,0,.35);
+
+}
+
+/* ================= RESPONSIVE PREP ================= */
+
+@media(max-width:992px){
+
+    .nav-links{
+
+        display:none;
+
+    }
+
+    .resume-btn{
+
+        display:none;
+
+    }
+
+    .menu-btn{
+
+        display:block;
+
+    }
+
+}
+/* Active Link */
+
+.nav-links a.active{
+
+    color:#FFFFFF;
+
+}
+
+.nav-links a.active::after{
+
+    width:100%;
+
+}
+/*=========================================
+            NAV ACTIONS
+=========================================*/
+
+.nav-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+#themeToggle{
+
+    width:48px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    color:#ffffff;
+
+    font-size:18px;
+
+    transition:.35s;
+
+}
+
+#themeToggle:hover{
+
+    transform:rotate(180deg);
+
+    background:#3B82F6;
+
+}
